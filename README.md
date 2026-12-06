@@ -1,6 +1,6 @@
 
 
-\# CloudGuard — AWS Cloud Security Scanner
+# CloudGuard — AWS Cloud Security Scanner
 
 
 
@@ -10,15 +10,15 @@ Terraform, and GitHub Actions.
 
 
 
-\*\*Course:\*\* IT 3200 — Cloud Computing
+**Course:** IT 3200 — Cloud Computing
 
-\*\*Project:\*\* Final Project
+**Project:** Final Project
 
-\*\*Region:\*\* us-west-2 (Oregon)
+**Region:** us-west-2 (Oregon)
 
 
 
-\## 1. Project Overview
+## 1. Project Overview
 
 
 
@@ -44,7 +44,7 @@ check results, findings, and severity information.
 
 
 
-\## 2. Project Objectives
+## 2. Project Objectives
 
 
 
@@ -62,7 +62,7 @@ check results, findings, and severity information.
 
 
 
-\## 3. Technologies Used
+## 3. Technologies Used
 
 
 
@@ -88,11 +88,11 @@ check results, findings, and severity information.
 
 
 
-\## 4. System Architecture
+## 4. System Architecture
 
 
 
-!\[CloudGuard Architecture](docs/architecture.png)
+![CloudGuard Architecture](docs/architecture.png)
 
 
 
@@ -100,15 +100,15 @@ CloudGuard has five main components:
 
 
 
-1\. Terraform defines and deploys AWS infrastructure.
+1. Terraform defines and deploys AWS infrastructure.
 
-2\. AWS hosts the S3 bucket with security protections.
+2. AWS hosts the S3 bucket with security protections.
 
-3\. Python and Boto3 inspect the deployed bucket.
+3. Python and Boto3 inspect the deployed bucket.
 
-4\. An IAM analyzer evaluates sample policy documents.
+4. An IAM analyzer evaluates sample policy documents.
 
-5\. A report generator combines findings into JSON.
+5. A report generator combines findings into JSON.
 
 
 
@@ -122,7 +122,7 @@ The CI/CD pipeline does not deploy AWS resources.
 
 
 
-\## 5. Infrastructure Deployment
+## 5. Infrastructure Deployment
 
 
 
@@ -182,11 +182,11 @@ Do not use root credentials for routine deployment.
 
 
 
-\## 6. Security Scanner Features
+## 6. Security Scanner Features
 
 
 
-\### S3 Public Access
+### S3 Public Access
 
 
 
@@ -208,7 +208,7 @@ All four must be enabled for this check to pass.
 
 
 
-\### S3 Encryption
+### S3 Encryption
 
 
 
@@ -224,7 +224,7 @@ such as AES256.
 
 
 
-\### IAM Policy Analysis
+### IAM Policy Analysis
 
 
 
@@ -248,7 +248,7 @@ It does not retrieve live IAM policies from AWS.
 
 
 
-\## 7. Installation and Setup
+## 7. Installation and Setup
 
 
 
@@ -308,7 +308,7 @@ region, or bucket name is different.
 
 
 
-\## 8. Running CloudGuard
+## 8. Running CloudGuard
 
 
 
@@ -360,7 +360,7 @@ Generated reports are excluded from Git tracking.
 
 
 
-\## 9. Testing and Validation
+## 9. Testing and Validation
 
 
 
@@ -414,7 +414,7 @@ They do not require live AWS access.
 
 
 
-\## 10. CI/CD with GitHub Actions
+## 10. CI/CD with GitHub Actions
 
 
 
@@ -434,7 +434,7 @@ The pipeline includes two jobs:
 
 
 
-\*\*Python Tests\*\*
+**Python Tests**
 
 \- Set up Python.
 
@@ -444,7 +444,7 @@ The pipeline includes two jobs:
 
 
 
-\*\*Terraform Validation\*\*
+**Terraform Validation**
 
 \- Initialize Terraform without a backend.
 
@@ -460,7 +460,7 @@ deploy infrastructure.
 
 
 
-\## 11. Results and Security Findings
+## 11. Results and Security Findings
 
 
 
@@ -510,7 +510,7 @@ vulnerability in the live AWS account.
 
 
 
-\## 12. Security Considerations and Limitations
+## 12. Security Considerations and Limitations
 
 
 
@@ -538,7 +538,7 @@ complete cloud security auditing solution.
 
 
 
-\## 13. Future Improvements
+## 13. Future Improvements
 
 
 
@@ -562,7 +562,7 @@ Potential improvements include:
 
 
 
-\## 14. AWS Resource Cleanup
+## 14. AWS Resource Cleanup
 
 
 
@@ -598,7 +598,7 @@ Terraform state must be retained until cleanup is complete.
 
 
 
-\## 15. Conclusion
+## 15. Conclusion
 
 
 
