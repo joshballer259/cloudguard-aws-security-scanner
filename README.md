@@ -92,7 +92,7 @@ check results, findings, and severity information.
 
 
 
-!\[CloudGuard Architecture](docs/CloudGuard%20AWS%20Security%20Architecture.png)
+!\[CloudGuard Architecture](docs/architecture.png)
 
 
 
